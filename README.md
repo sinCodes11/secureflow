@@ -15,7 +15,9 @@
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
 </p>
 
-Automated security incident response platform built on n8n — processes alerts from LogMind, CloudSentry, and external sources, enriches them with threat intelligence, and executes response playbooks in under 5 seconds.
+Automated security incident response platform built on n8n — processes alerts from LogMind, CloudSentry, and external sources, enriches them with threat intelligence, and executes response playbooks.
+
+> **Status:** portfolio prototype. I built it to learn the stack; it has not been deployed or used in production, so no performance numbers are claimed.
 
 ## Architecture
 
@@ -143,14 +145,6 @@ docker-compose up -d
 - Webhook input sanitization and rate limiting
 - Secrets via environment variables (Vault-ready)
 - Complete audit trail for every automated action
-
-## Performance Targets
-
-| Metric | Target |
-|--------|--------|
-| Alert enrichment time | < 5 seconds |
-| Throughput | 100+ incidents/hour |
-| SLA acknowledgement | 95% within 2 minutes |
 
 ## Repository Structure
 
